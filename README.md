@@ -1,5 +1,5 @@
 # final-trabajo
-descripcion de la tarea final de gestion de calidad web
+descripcion de la tarea final de gestion de calidad web 
 2. Desarrollo y personalización de la página
 En el subsitio de Informática se incorporó contenido relacionado con la Gestión de Calidad Web.
 
