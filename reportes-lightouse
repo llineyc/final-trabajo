@@ -1,0 +1,14 @@
+# Reportes de Lighthouse
+
+En esta carpeta se almacenarán los reportes generados
+con Lighthouse durante las evaluaciones del sitio web.
+
+Se incluirán:
+
+- Reporte inicial en formato HTML.
+- Reporte inicial en formato JSON.
+- Reporte final en formato HTML.
+- Reporte final en formato JSON.
+
+Los archivos permitirán comparar el estado del sitio
+antes y después de las modificaciones.
